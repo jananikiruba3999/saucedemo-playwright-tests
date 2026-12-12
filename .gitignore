@@ -1,0 +1,8 @@
+# Files Git should NOT save (made automatically, or private)
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/
+test-results/
+.venv/
+venv/
