@@ -56,13 +56,19 @@ Automated UI tests for [saucedemo.com](https://www.saucedemo.com), a demo e-comm
 
 ## How to run
 
-**1. Install the packages and the browsers**
+**1. Copy the project to your computer**
+```
+git clone https://github.com/jananikiruba3999/saucedemo-playwright-tests.git
+cd saucedemo-playwright-tests
+```
+
+**2. Install the packages and the browsers**
 ```
 pip install -r requirements.txt
 playwright install
 ```
 
-**2. Run the tests** (from the project folder)
+**3. Run the tests** (from the project folder)
 ```
 pytest                      # all tests
 pytest -m smoke             # smoke tests only
@@ -70,7 +76,7 @@ pytest -m regression        # regression tests only
 pytest --headed             # watch the browser
 ```
 
-**3. Create an HTML report**
+**4. Create an HTML report**
 ```
 pytest --html=reports/report.html --self-contained-html
 ```
